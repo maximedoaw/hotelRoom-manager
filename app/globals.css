@@ -1,26 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700&display=swap");
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fafcfb;
+  --foreground: #1a3c2e;
+  --primary-dark: #1a3c2e;
+  --primary-green: #2d6a4f;
+  --secondary-sage: #4a7c59;
+  --light-mint: #d8f3dc;
+  --warm-white: #fefefe;
+  --warning-booked: #e5484d;
+  --orange-money: #ff6600;
+  --mtn-yellow: #ffcc00;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-serif: "Fraunces", serif;
+  --font-sans: "DM Sans", sans-serif;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+/* Date picker personnalisé (react-day-picker v9) */
+.rdp-root {
+  --rdp-accent-color: #2d6a4f;
+  --rdp-accent-background-color: #d8f3dc;
+  --rdp-day_button-height: 2.5rem;
+  --rdp-day_button-width: 2.5rem;
+  --rdp-range_middle-background-color: #d8f3dc;
+  --rdp-range_middle-color: #1a3c2e;
+}
+.rdp-day_button {
+  border-radius: 0.75rem;
+  font-weight: 500;
+}
+.rdp-day_button:hover:not([disabled]):not(.rdp-selected) {
+  background: #d8f3dc;
+  color: #1a3c2e;
+}
+.rdp-selected .rdp-day_button,
+.rdp-range_middle .rdp-day_button {
+  background: #2d6a4f !important;
+  color: white !important;
+}
+.rdp-range_start.rdp-range_end .rdp-day_button {
+  border-radius: 0.75rem;
+}
+.rdp-month_caption {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: #1a3c2e;
+}
+.rdp-weekday {
+  color: #4a7c59;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+.rdp-nav_button {
+  border-radius: 0.5rem;
+  color: #2d6a4f;
+}
+.rdp-nav_button:hover {
+  background: #d8f3dc;
 }

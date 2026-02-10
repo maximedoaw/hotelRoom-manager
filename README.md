@@ -1,4 +1,20 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hotel Manager (Next.js)
+
+Application de vitrine et réservation d’hôtel : landing page avec liste de chambres, détail + réservation (dates, prix, simulation Orange Money / MTN MoMo), espace « Mes réservations » et panneau admin (CRUD chambres, statut, liste des réservations). Stack : Next.js 15 (App Router), Tailwind, Convex, Clerk.
+
+## Configuration
+
+1. **Variables d’environnement** (`.env.local`)  
+   - Convex : `npx convex dev` remplit `NEXT_PUBLIC_CONVEX_URL` (et optionnellement `CONVEX_DEPLOYMENT`).  
+   - Clerk : créez une application sur [dashboard.clerk.com](https://dashboard.clerk.com), puis ajoutez :
+     - `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`
+     - `CLERK_SECRET_KEY`
+   - Admin : définissez `NEXT_PUBLIC_ADMIN_EMAIL` avec l’email autorisé à accéder à l’espace admin (ex. `vous@exemple.com`). Seul ce compte verra le lien « Admin » et pourra ouvrir `/admin`.
+
+2. **Lancer le projet**  
+   - Terminal 1 : `npx convex dev`  
+   - Terminal 2 : `npm run dev`  
+   Ouvrir [http://localhost:3000](http://localhost:3000).
 
 ## Getting Started
 
